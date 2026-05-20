@@ -1,0 +1,184 @@
+{
+  "submission_id": "SUB-003",
+  "status": "complete",
+  "processed_at": "2026-05-07T19:43:10.244669",
+  "documents_processed": 3,
+  "classification": {
+    "primary_line": "multi_line",
+    "secondary_lines": [],
+    "confidence": 0.98,
+    "reasoning": "Step 1: The document types present are 'application', 'fleet_schedule', and 'property_schedule'.\nStep 2: 'fleet_schedule' belongs to commercial auto. 'property_schedule' belongs to commercial property. The 'application' document pertains to both.\nStep 3: The 'application' document explicitly requests both 'commercial_auto' and 'commercial_property' coverage.\nStep 4: Since both commercial auto (indicated by the fleet schedule) and commercial property (indicated by the property schedule) are present and requested, this is a multi-line submission.\nStep 5: The submission includes both a fleet schedule and a property schedule, and the application explicitly requests both commercial auto and commercial property coverage, thus it is classified as multi-line with high confidence."
+  },
+  "validation": {
+    "completeness_score": 1.0,
+    "field_status": {
+      "insured_name": {
+        "status": "complete",
+        "value": "Sunrise Logistics and Storage",
+        "note": null
+      },
+      "business_type": {
+        "status": "complete",
+        "value": "logistics_and_warehousing",
+        "note": null
+      },
+      "industry_sic": {
+        "status": "complete",
+        "value": "4220",
+        "note": null
+      },
+      "annual_revenue": {
+        "status": "complete",
+        "value": 33000000,
+        "note": null
+      },
+      "employee_count": {
+        "status": "complete",
+        "value": 210,
+        "note": null
+      },
+      "effective_date": {
+        "status": "complete",
+        "value": "2026-07-15",
+        "note": null
+      },
+      "requested_coverage": {
+        "status": "complete",
+        "value": [
+          "commercial_auto",
+          "commercial_property"
+        ],
+        "note": null
+      },
+      "years_in_business": {
+        "status": "complete",
+        "value": 9,
+        "note": null
+      },
+      "prior_carrier": {
+        "status": "complete",
+        "value": "Hartford Insurance",
+        "note": null
+      },
+      "vehicle_count": {
+        "status": "complete",
+        "value": 32,
+        "note": null
+      },
+      "vehicle_types": {
+        "status": "complete",
+        "value": [
+          "medium_truck",
+          "cargo_van"
+        ],
+        "note": null
+      },
+      "model_years": {
+        "status": "complete",
+        "value": [
+          2022,
+          2021
+        ],
+        "note": null
+      },
+      "total_fleet_value": {
+        "status": "complete",
+        "value": 2890000,
+        "note": null
+      },
+      "garaging_locations": {
+        "status": "complete",
+        "value": [
+          "75201"
+        ],
+        "note": null
+      },
+      "radius_of_operation": {
+        "status": "complete",
+        "value": "300_miles",
+        "note": null
+      },
+      "states_operated": {
+        "status": "complete",
+        "value": [
+          "TX",
+          "OK",
+          "LA"
+        ],
+        "note": null
+      },
+      "driver_list_provided": {
+        "status": "missing",
+        "value": null,
+        "note": "The 'driver_list_provided' field is marked as null in the extracted data, indicating it was not found or could not be extracted. This field is required for a complete submission."
+      },
+      "property_count": {
+        "status": "complete",
+        "value": 1,
+        "note": null
+      },
+      "building_addresses": {
+        "status": "complete",
+        "value": [
+          "500 Commerce Dr, Dallas, TX 75201"
+        ],
+        "note": null
+      },
+      "construction_types": {
+        "status": "complete",
+        "value": [
+          "masonry"
+        ],
+        "note": null
+      },
+      "square_footage": {
+        "status": "complete",
+        "value": [
+          50000
+        ],
+        "note": null
+      },
+      "building_values": {
+        "status": "complete",
+        "value": [
+          5500000
+        ],
+        "note": null
+      },
+      "occupancy_types": {
+        "status": "complete",
+        "value": [
+          "warehouse"
+        ],
+        "note": null
+      },
+      "protection_class": {
+        "status": "complete",
+        "value": [
+          4
+        ],
+        "note": null
+      },
+      "sprinkler_present": {
+        "status": "complete",
+        "value": [
+          true
+        ],
+        "note": null
+      }
+    },
+    "missing_fields": [
+      "driver_list_provided"
+    ],
+    "validation_notes": "The submission is mostly complete, with all required fields extracted except for 'driver_list_provided'. This missing field needs to be addressed to consider the submission fully complete."
+  },
+  "routing": {
+    "queue": "Mixed Queue",
+    "routing_reason": "The line of business is 'multi_line', which matches Rule 5. The completeness score is 1.0, so Rule 1 does not apply.",
+    "priority": "routine",
+    "action_needed": "request_missing_info"
+  },
+  "summary": "## Intake Summary Report - Submission SUB-004\n\n**Insured:** Sunrise Logistics and Storage\n\n---\n\n### Application Details:\n\n*   ✅ **Insured Name:** Sunrise Logistics and Storage\n*   ✅ **Business Type:** Logistics and Warehousing\n*   ✅ **Industry SIC Code:** 4220\n*   ✅ **Annual Revenue:** $33,000,000\n*   ✅ **Employee Count:** 210\n*   ✅ **Effective Date:** July 15, 2026\n*   ✅ **Requested Coverages:** Commercial Auto, Commercial Property\n*   ✅ **Years in Business:** 9\n*   ✅ **Prior Carrier:** Hartford Insurance\n\n### Commercial Auto Details:\n\n*   ✅ **Vehicle Count:** 32\n*   ✅ **Vehicle Types:** Medium Truck, Cargo Van\n*   ✅ **Model Years:** 2022, 2021\n*   ✅ **Total Fleet Value:** $2,890,000\n*   ✅ **Garaging Locations (ZIP):** 75201\n*   ✅ **Radius of Operation:** 300 miles\n*   ✅ **States Operated In:** TX, OK, LA\n*   ⚠️ **Driver List Provided:** **MISSING** - We need a list of all drivers who operate the vehicles. Please ask the broker to provide this information.\n\n### Commercial Property Details:\n\n*   ✅ **Property Count:** 1\n*   ✅ **Building Addresses:** 500 Commerce Dr, Dallas, TX 75201\n*   ✅ **Construction Types:** Masonry\n*   ✅ **Square Footage:** 50,000 sq ft\n*   ✅ **Building Values:** $5,500,000\n*   ✅ **Occupancy Types:** Warehouse\n*   ✅ **Protection Class:** 4\n*   ✅ **Sprinkler System Present:** Yes\n\n---\n\n### Classification:\n\nThis submission is classified as **Multi-Line** because it includes requests for both Commercial Auto and Commercial Property insurance.\n\n---\n\n### Completeness Score:\n\n17 out of 18 fields are complete.\n\n### Queue Assignment & Next Steps:\n\nThe submission has been assigned to the **Mixed Queue**.\n\nThe next step is to **request missing information**. Please contact the broker immediately to obtain the missing Driver List for the Commercial Auto coverage.\n\n---",
+  "user_role": "clerk",
+  "insured_name": "Sunrise Logistics and Storage"
+}

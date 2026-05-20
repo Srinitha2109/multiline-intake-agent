@@ -1,0 +1,61 @@
+SUB-002 - Midwest Distribution Corp.
+
+Insured Information:
+
+* Insured Name: Midwest Distribution Corp.
+* Business Type: Warehouse Distribution
+* Industry SIC Code: 5040
+* Annual Revenue: $28,000,000
+* Employee Count: 180
+* Years in Business: 12
+* Prior Carrier: Travelers Insurance
+
+Coverage Details:
+
+* Effective Date: August 1, 2026
+* Requested Coverage: Commercial Property
+* Requested Limits:
+  * Building: $8,500,000
+  * Business Interruption: $2,000,000
+  * Contents: $3,200,000
+
+Property Schedule Details:
+
+* Property Count: 2
+* Building Addresses: 1200 Industrial Blvd, Chicago, IL 60601; 340 Commerce Way, Chicago, IL 60602
+* Square Footage: 75,000; 12,000
+* Construction Types: Fire Resistive; Masonry
+* Occupancy Types: Warehouse Distribution; Office
+* Protection Class: 3; 3
+* Sprinkler Present: Yes; No
+* Building Values: $8,500,000; $2,100,000
+
+Building Details:
+
+* Alarm System: Yes
+* Electrical Updated: 2015
+* Fire Suppression: Wet Pipe Sprinkler
+* Heating Type: Forced Air Gas
+* Last Inspection Year: 2024
+* Loading Docks: 8
+* Plumbing Updated: 2010
+* Roof Type: Flat Membrane
+* Roof Year: 2018
+* Security Cameras: Yes
+* Stories: 1
+
+Missing Information:
+
+* ⚠️ The sum of individual building values ($10,600,000) does not match the total requested building limit ($8,500,000). Requires clarification.
+
+Classification:
+
+* Warehouse Distribution
+
+Completeness Score: 0.8
+
+Queue Assignment:
+
+* Queue: Hold Queue
+* Next Steps: Manual Review
+* Reasoning: Default manual review due to sufficient completeness and unknown line of business.
