@@ -1,0 +1,12 @@
+.env
+credentials.json
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.git/
+.gitignore
+*.log
+data/processed/
+data/a2a_staging/

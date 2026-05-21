@@ -1,0 +1,66 @@
+# docker-compose.yml — local development / testing only
+# For production, deploy each service to Cloud Run individually.
+
+services:
+
+  document_parser:
+    build:
+      context: .
+      dockerfile: Dockerfile.document_parser
+    ports:
+      - "8001:8001"
+    env_file: .env
+    environment:
+      - A2A_AGENT_HOST=document_parser   # service-name reachable inside Docker network
+    volumes:
+      - ./data:/app/data                  # share submission data across agents
+
+  validator:
+    build:
+      context: .
+      dockerfile: Dockerfile.validator
+    ports:
+      - "8002:8002"
+    env_file: .env
+    environment:
+      - A2A_AGENT_HOST=validator
+    volumes:
+      - ./data:/app/data
+    depends_on:
+      - document_parser
+
+  router:
+    build:
+      context: .
+      dockerfile: Dockerfile.router
+    ports:
+      - "8003:8003"
+    env_file: .env
+    environment:
+      - A2A_AGENT_HOST=router
+    volumes:
+      - ./data:/app/data
+    depends_on:
+      - validator
+
+  orchestrator:
+    build:
+      context: .
+      dockerfile: Dockerfile.orchestrator
+    ports:
+      - "8000:8000"
+    env_file: .env
+    volumes:
+      - ./data:/app/data
+      # Mount GCP credentials at runtime (do NOT bake into image)
+      - ./credentials.json:/app/credentials.json:ro
+    environment:
+      - GOOGLE_APPLICATION_CREDENTIALS=/app/credentials.json
+      # Point sub-agent cards at Docker service names
+      - DOCUMENT_PARSER_HOST=http://document_parser:8001
+      - VALIDATOR_HOST=http://validator:8002
+      - ROUTER_HOST=http://router:8003
+    depends_on:
+      - document_parser
+      - validator
+      - router
